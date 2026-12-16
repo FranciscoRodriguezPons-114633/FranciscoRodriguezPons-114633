@@ -1,6 +1,6 @@
 # Francisco Rodriguez Pons
 
-**Full Stack Developer** · TypeScript · Next.js · Node.js · C#/.NET · Java/Spring Boot
+**Full Stack Developer** · TypeScript · Next.js · Node.js · C#/.NET · Java/Spring Boot\
 Córdoba, Argentina · Español nativo · Inglés avanzado
 
 Construyo aplicaciones web y servicios backend de punta a punta, con foco en **seguridad, testing automatizado y entregas iterativas**. Desarrollo con **Claude Code** como parte de mi flujo de trabajo: planificación, implementación, tests y code review con agentes de IA.
@@ -35,11 +35,11 @@ También desarrollé un **portal privado de documentación técnica** para Maila
 
 ## Stack
 
-**Lenguajes:** TypeScript · JavaScript · C# · Java · SQL
-**Frontend:** React · Next.js · Angular · Tailwind CSS
-**Backend:** Node.js · .NET · Spring Boot · APIs REST · WebSocket
-**Datos:** PostgreSQL · Supabase · Redis · MongoDB · Cassandra · Neo4j
-**Calidad y DevOps:** Vitest · Playwright · JUnit 5 · Docker · GitHub Actions · Vercel
+- **Lenguajes:** TypeScript · JavaScript · C# · Java · SQL
+- **Frontend:** React · Next.js · Angular · Tailwind CSS
+- **Backend:** Node.js · .NET · Spring Boot · APIs REST · WebSocket
+- **Datos:** PostgreSQL · Supabase · Redis · MongoDB · Cassandra · Neo4j
+- **Calidad y DevOps:** Vitest · Playwright · JUnit 5 · Docker · GitHub Actions · Vercel
 
 ## Contacto
 
